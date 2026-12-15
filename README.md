@@ -107,6 +107,7 @@ Academic and industry research on AI applications in security.
 
 ### Models & Datasets
 
+- [Antares Technical Report](https://arxiv.org/abs/2608.02407) - Family of compact, open-weight models (350M, 1B, 3B) trained through SFT and RL with verifiable rewards for repository-scale vulnerability localization, achieving competitive performance against substantially larger frontier models.
 - [Foundation-Sec Technical Report](https://huggingface.co/fdtn-ai/Foundation-Sec-8B/blob/main/Technical_Report.pdf) - Detailed methodology for domain-adaptation of Llama-3.1 for cybersecurity applications.
 - [Primus Paper](https://arxiv.org/abs/2502.11191) - First open-source cybersecurity dataset collection addressing critical pretraining corpus shortage.
 
