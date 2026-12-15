@@ -146,6 +146,7 @@ Software tools that implement AI for security applications.
 - [VibeShield & Vibe Security Checklist](https://github.com/zColdWater/vibe-security-checklist) - MIT pre-launch security guardrails for AI-built web apps (`.cursor/rules/security.mdc`, zero-dependency bundle secret scanner, 8 deployment/RLS configs) paired with a free passive 116-check live URL & Observatory header scanner.
 
 - [SkillHawk](https://github.com/Berserk-hub150/skillhawk) - Zero-dependency static security scanner for Agent Skills, SKILL.md files, and MCP configurations; flags prompt injection, unsafe shell behavior, credential access, privilege escalation, and data-exfiltration patterns without executing the target.
+- [QuorumProof MCP & Verify](https://github.com/Quorum-Proof/quorumproof-verify) - MIT offline SHA-256/Ed25519 release-evidence verifier CLI paired with a free, zero-signup read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, `com.quorumproof/quorumproof-mcp`) for deterministic live DNS/DMARC/SPF/DNSSEC/CAA/MTA-STS security posture audits.
 
 ### Learning Environments
 
