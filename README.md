@@ -113,6 +113,7 @@ Academic and industry research on AI applications in security.
 
 ### Benchmarking & Evaluations
 
+- [VLoc Bench](https://github.com/cisco-foundation-ai/vulnerability-localization-benchmark) - Repository-scale agentic vulnerability localization benchmark comprising 500 tasks across 290 real-world repositories, and 147 CWE categories.
 - [SecBench Paper](https://arxiv.org/abs/2412.20787) - Multi-dimensional benchmark dataset with unprecedented scale for LLM cybersecurity evaluation.
 - [NYU CTF Bench Paper](https://arxiv.org/abs/2406.05590) - First scalable benchmark focusing on offensive security through CTF challenges.
 - [SECURE Paper](https://arxiv.org/abs/2405.20441) - Industry-focused benchmark targeting Industrial Control System security knowledge evaluation.
