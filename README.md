@@ -146,6 +146,7 @@ Software tools that implement AI for security applications.
 - [VibeShield & Vibe Security Checklist](https://github.com/zColdWater/vibe-security-checklist) - MIT pre-launch security guardrails for AI-built web apps (`.cursor/rules/security.mdc`, zero-dependency bundle secret scanner, 8 deployment/RLS configs) paired with a free passive 116-check live URL & Observatory header scanner.
 
 - [SkillHawk](https://github.com/Berserk-hub150/skillhawk) - Zero-dependency static security scanner for Agent Skills, SKILL.md files, and MCP configurations; flags prompt injection, unsafe shell behavior, credential access, privilege escalation, and data-exfiltration patterns without executing the target.
+- [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) - Passive, read-only AI crawler access-control auditor checking `robots.txt` rules across 22 AI training and retrieval bots (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, etc.) plus `/llms.txt` exposure, paired with the MIT zero-dependency Python CLI [`ai-crawler-robots-audit`](https://github.com/Pocketaigc/ai-crawler-robots-audit).
 
 ### Learning Environments
 
