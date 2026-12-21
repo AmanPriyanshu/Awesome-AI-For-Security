@@ -120,6 +120,7 @@ Academic and industry research on AI applications in security.
 - [CyberMetric Paper](https://arxiv.org/abs/2402.07688) - RAG-based cybersecurity benchmark with human-validated questions across diverse knowledge areas.
 - [SecLLMHolmes Paper](https://arxiv.org/abs/2312.12575v3) - Comprehensive analysis revealing significant non-robustness in LLM vulnerability identification capabilities.
 - [LLM Offensive Security Benchmarking](https://arxiv.org/abs/2504.10112v1) - Analysis of evaluation methodologies for LLM-driven offensive security tools with recommendations.
+- [Warden Lab Notes](https://github.com/oumuamuawarden/warden-lab-notes) - Evaluation of six AI security agent configurations against a high-interaction honeypot with aggregate results from 180 trials.
 
 ### Other
 
