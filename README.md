@@ -73,6 +73,7 @@ Resources designed for training and fine-tuning AI systems on security-related t
 
 - [AI AppSec Index](https://github.com/alpha-one-index/ai-appsec-index) - Open-source reference with 6 structured datasets covering AI remediation benchmarks, ASPM vendor matrix, 48+ real CVEs in AI-generated code, EU CRA compliance mapping, and SAST false positive rates. Available in JSON/CSV with an interactive dashboard.
 - [AI Science Tracker Global Vulnerability Dataset](https://aisciencetracker.org/security.html) - About 470,000 CVEs and advisories joined from original sources (CVE, NVD, GHSA, OSV), with a flag for vulnerabilities found with AI. CC BY 4.0, full files on Hugging Face, also queryable through a free read-only remote MCP server.
+- [Xcelcor scam & breach data](https://xcelcor.com/research/scam-calls) - Free consumer-scam intelligence: scam alerts, data breaches, exploited-flaw tracker and FTC phone-complaint rankings — queryable via a free read-only JSON API and MCP server, schema.org-marked.
 
 ## Benchmarks & Evaluation
 
