@@ -176,7 +176,7 @@ AI systems designed to perform security-related tasks with varying degrees of au
 - [BugTraceAI](https://github.com/BugTraceAI/BugTraceAI) - Open-source multi-agent platform for authorized web application security testing with validation, evidence capture, and reporting.
 - [RedAmon](https://github.com/samugit83/redamon) - Open-source autonomous red team agent that chains reconnaissance, exploitation from a Kali sandbox and post-exploitation behind human approval gates, then opens pull requests that fix what it finds.
 - [RedCodeAgent](https://github.com/1mocat/RedCodeAgent) - Autonomous red-teaming agent that attacks code agents, using an adaptive memory to select and combine attack tools and sandboxed execution to verify results (ICLR 2026).
-- [DecodingTrust-Agent Platform (DTap)](https://github.com/AI-secure/DecodingTrust-Agent-Platform) - Red-teaming platform with an autonomous agent (DTap-Red) that searches for attacks on AI agents across 14 domains and 50+ simulated environments, plus a benchmark (DTap-Bench).
+- [DecodingTrust-Agent Platform (DTap)](https://github.com/AI-secure/DecodingTrust-Agent-Platform) - Red-teaming platform with an autonomous agent (DTap-Red) that searches for attacks on AI agents across 14 domains and 50+ simulated environments, plus a benchmark (DTap-Bench) (ICLR 2027).
 
 ## Contribute
 
