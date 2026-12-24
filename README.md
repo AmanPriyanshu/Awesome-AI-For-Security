@@ -165,6 +165,7 @@ AI systems designed to perform security-related tasks with varying degrees of au
 - [Fraim](https://github.com/fraim-dev/fraim) A flexible framework for security teams to build and deploy AI-powered workflows.
 - [Cynative](https://github.com/cynative/cynative) - Agentic security CLI that runs code in a built-in sandbox to research AWS, GCP, Azure, Kubernetes, GitHub and GitLab. Read-only enforced by default.
 - [rust-in-peace](https://github.com/scadastrangelove/rust-in-peace) - Agentic security-review harness for Rust projects that autonomously finds, triages, fuzz-verifies, reports, and patches unsafe/FFI memory bugs, panic-DoS, and deserialization-trust issues.
+- [BlueCodeAgent](https://github.com/1mocat/BlueCodeAgent) - Blue-teaming agent that detects vulnerable code and malicious code-generation requests, using automated red teaming to generate risky cases, constitution summarization and dynamic code analysis (ICML 2026).
 
 ### Red Team Agents
 
@@ -174,6 +175,8 @@ AI systems designed to perform security-related tasks with varying degrees of au
 - [HunterX](https://github.com/nullc0d30/HunterX) - Open source AI-assisted vulnerability discovery, validation, and proof engine for security testing and red-team workflows.
 - [BugTraceAI](https://github.com/BugTraceAI/BugTraceAI) - Open-source multi-agent platform for authorized web application security testing with validation, evidence capture, and reporting.
 - [RedAmon](https://github.com/samugit83/redamon) - Open-source autonomous red team agent that chains reconnaissance, exploitation from a Kali sandbox and post-exploitation behind human approval gates, then opens pull requests that fix what it finds.
+- [RedCodeAgent](https://github.com/1mocat/RedCodeAgent) - Autonomous red-teaming agent that attacks code agents, using an adaptive memory to select and combine attack tools and sandboxed execution to verify results (ICLR 2026).
+- [DecodingTrust-Agent Platform (DTap)](https://github.com/AI-secure/DecodingTrust-Agent-Platform) - Red-teaming platform with an autonomous agent (DTap-Red) that searches for attacks on AI agents across 14 domains and 50+ simulated environments, plus a benchmark (DTap-Bench).
 
 ## Contribute
 
