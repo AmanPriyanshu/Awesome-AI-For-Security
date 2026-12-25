@@ -165,6 +165,7 @@ AI systems designed to perform security-related tasks with varying degrees of au
 - [Fraim](https://github.com/fraim-dev/fraim) A flexible framework for security teams to build and deploy AI-powered workflows.
 - [Cynative](https://github.com/cynative/cynative) - Agentic security CLI that runs code in a built-in sandbox to research AWS, GCP, Azure, Kubernetes, GitHub and GitLab. Read-only enforced by default.
 - [rust-in-peace](https://github.com/scadastrangelove/rust-in-peace) - Agentic security-review harness for Rust projects that autonomously finds, triages, fuzz-verifies, reports, and patches unsafe/FFI memory bugs, panic-DoS, and deserialization-trust issues.
+- [AgentVault](https://github.com/ofraMesseJ/AgentVault) - Open-source (MIT) hardened Python AI agent runtime with 9 built-in tools (Bash, Browser, Database, Email, Calendar, GitHub, HTTP, File, Python) and integrated `nyxsynth-mcp` hard spend limits, recipient allowlists, and 1-call kill-switch guardrails for isolated execution.
 
 ### Red Team Agents
 
