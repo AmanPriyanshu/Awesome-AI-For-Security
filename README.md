@@ -146,6 +146,7 @@ Software tools that implement AI for security applications.
 - [VibeShield & Vibe Security Checklist](https://github.com/zColdWater/vibe-security-checklist) - MIT pre-launch security guardrails for AI-built web apps (`.cursor/rules/security.mdc`, zero-dependency bundle secret scanner, 8 deployment/RLS configs) paired with a free passive 116-check live URL & Observatory header scanner.
 
 - [SkillHawk](https://github.com/Berserk-hub150/skillhawk) - Zero-dependency static security scanner for Agent Skills, SKILL.md files, and MCP configurations; flags prompt injection, unsafe shell behavior, credential access, privilege escalation, and data-exfiltration patterns without executing the target.
+- [web3-safety-mcp](https://github.com/R7lab/web3-safety-mcp) - Zero-dependency, zero-API-key Python MCP server (MIT, stdio/Streamable HTTP/multi-arch OCI) giving AI agents 6 read-only Web3 pre-trade safety guardrails: token rug checks, wallet risk/sanctions flags, DeFiLlama yield risk filters, stablecoin depeg alerts, gas cost estimation, and market sentiment.
 
 ### Learning Environments
 
