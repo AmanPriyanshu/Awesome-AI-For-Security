@@ -146,6 +146,7 @@ Software tools that implement AI for security applications.
 - [VibeShield & Vibe Security Checklist](https://github.com/zColdWater/vibe-security-checklist) - MIT pre-launch security guardrails for AI-built web apps (`.cursor/rules/security.mdc`, zero-dependency bundle secret scanner, 8 deployment/RLS configs) paired with a free passive 116-check live URL & Observatory header scanner.
 
 - [SkillHawk](https://github.com/Berserk-hub150/skillhawk) - Zero-dependency static security scanner for Agent Skills, SKILL.md files, and MCP configurations; flags prompt injection, unsafe shell behavior, credential access, privilege escalation, and data-exfiltration patterns without executing the target.
+- [JEV Perspective Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) - Open-source (MIT) drop-in replacement for Google Perspective API v1alpha1 (sunset 2026-12-31) with zero-dependency SARIF v2.1.0 GitHub Code Scanning / GitLab CI gates, historical float-threshold drift calibration (`TOXICITY`/`SEVERE_TOXICITY`/`THREAT`), EU DSA Art. 16-17 Statement of Reasons & HMAC-signed ChatOps webhooks, and 50-vector red-team benchmarks.
 
 ### Learning Environments
 
