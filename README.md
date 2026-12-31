@@ -146,6 +146,7 @@ Software tools that implement AI for security applications.
 - [VibeShield & Vibe Security Checklist](https://github.com/zColdWater/vibe-security-checklist) - MIT pre-launch security guardrails for AI-built web apps (`.cursor/rules/security.mdc`, zero-dependency bundle secret scanner, 8 deployment/RLS configs) paired with a free passive 116-check live URL & Observatory header scanner.
 
 - [SkillHawk](https://github.com/Berserk-hub150/skillhawk) - Zero-dependency static security scanner for Agent Skills, SKILL.md files, and MCP configurations; flags prompt injection, unsafe shell behavior, credential access, privilege escalation, and data-exfiltration patterns without executing the target.
+- [ward](https://github.com/whereisdw/ward) - Open-source Rust CLI that runs a read-only local audit of Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network calls with zero telemetry.
 
 ### Learning Environments
 
