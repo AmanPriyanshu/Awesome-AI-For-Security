@@ -55,6 +55,7 @@ AI models specialized for security applications and scenarios.
 - [Llama-Primus-Base](https://huggingface.co/trendmicro-ailab/Llama-Primus-Base) - Foundation model with cybersecurity-specific pretraining on proprietary corpus.
 - [Llama-Primus-Merged](https://huggingface.co/trendmicro-ailab/Llama-Primus-Merged) - Combined model through pretraining and instruction fine-tuning.
 - [Llama-Primus-Reasoning](https://huggingface.co/trendmicro-ailab/Llama-Primus-Reasoning) - Reasoning-specialized model enhancing security certification through o1-distilled reasoning patterns.
+- [mcp-skill-security-scanner](https://github.com/applecore2002-sketch/mcp-skill-security-scanner) - Zero-dependency MIT static OWASP MCP01–MCP06 & `SKILL.md` prompt-injection scanner and deterministic SHA-256 rug-pull lockfile CLI.
 
   
 ## Datasets
